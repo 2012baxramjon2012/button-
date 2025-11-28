@@ -1,0 +1,21 @@
+body{
+    text-align: center;
+    background-color: rgb(25, 25, 111);
+    color: white;
+
+}
+button{
+    background-color: aqua;
+    padding: 1px 30px;
+    cursor: pointer;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgb(0, 200, 255);
+    margin-top: 100px;
+    width: 150px;
+    height: 70px;
+}
+button:hover{
+ rotate: 30deg; 
+ box-shadow:0 0 40px rgb(0, 200, 255) ;  
+}
+
